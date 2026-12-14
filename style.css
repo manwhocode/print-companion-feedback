@@ -1,0 +1,18 @@
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 0 70%,#123c4880,transparent 58%),radial-gradient(ellipse at 100% 10%,#34255666,transparent 55%),#060e19;color:#f2f7ff;min-height:100vh;font:16px/1.45 system-ui,sans-serif}
+main{width:min(94%,660px);margin:auto;padding:clamp(16px,5vh,60px) 0}
+header,.file,.tabs,button{display:flex;align-items:center;gap:12px}
+header{font-weight:750;letter-spacing:-.4px;font-size:clamp(16px,4vw,21px);margin:0 0 22px}
+header img{border-radius:11px}select,button,textarea{font:inherit;color:inherit;border:1px solid #3c5976;border-radius:12px;background:#102338;padding:11px 15px}
+select{font-size:14px;margin-left:auto;padding:8px}section{border:1px solid #39556f;border-radius:22px;background:linear-gradient(140deg,#172e44,#0b1728 65%);box-shadow:0 20px 60px #0004,inset 0 1px 5px #4486ba24;padding:clamp(16px,4vw,32px)}
+h1{font-size:clamp(26px,6vw,36px);line-height:1.15;letter-spacing:-.04em;margin:0 0 22px}button,.file label{cursor:pointer;font-weight:600;justify-content:center}
+.tabs{margin-bottom:22px}.tabs button{flex:1;align-self:stretch}.tabs button[aria-pressed=true]{color:#beff40;background:#203723;border-color:#a1db38;box-shadow:inset 0 0 16px #baff3814}
+svg{width:24px;min-width:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+textarea{margin-top:9px;resize:vertical;display:block;width:100%;background:#081627}
+button:hover,select:hover{border-color:#9bbbd2}:focus-visible,.file:focus-within{outline:2px solid #b4f839;outline-offset:3px}
+.count{text-align:right;font-size:13px;margin:4px 0 12px}.file{position:relative;flex-wrap:wrap;padding:16px;justify-content:center;border:1px dashed #56748d;border-radius:12px;color:#cadff5}input{cursor:pointer;opacity:0;position:absolute;inset:0;width:100%;height:100%}small,.count,p,footer{color:#abc2d7}p{font-size:14px;margin:20px 0}
+#preview{max-width:100%;max-height:210px;border-radius:12px;margin:12px auto;display:block}
+#remove{margin:auto;padding:6px 12px;font-size:14px}
+.send{width:100%;min-height:48px;color:#10200c;background:#b9fa34;border:0;font-weight:750}button:disabled{opacity:.55;cursor:default}
+#status:not(:empty){margin:15px 0;color:#ccfa7c;overflow-wrap:anywhere}#status.error{color:#ffb5ad}footer{margin-top:22px;text-align:center;font-size:14px}
+@media(max-width:500px){.tabs button{font-size:14px;flex-direction:column;padding:10px 6px;gap:4px}header{gap:7px}.file{gap:5px}}
+[hidden]{display:none!important}
