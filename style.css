@@ -9,10 +9,15 @@ h1{font-size:clamp(26px,6vw,36px);line-height:1.15;letter-spacing:-.04em;margin:
 svg{width:24px;min-width:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 textarea{margin-top:9px;resize:vertical;display:block;width:100%;background:#081627}
 button:hover,select:hover{border-color:#9bbbd2}:focus-visible,.file:focus-within{outline:2px solid #b4f839;outline-offset:3px}
-.count{text-align:right;font-size:13px;margin:4px 0 12px}.file{position:relative;flex-wrap:wrap;padding:16px;justify-content:center;border:1px dashed #56748d;border-radius:12px;color:#cadff5}input{cursor:pointer;opacity:0;position:absolute;inset:0;width:100%;height:100%}small,.count,p,footer{color:#abc2d7}p{font-size:14px;margin:20px 0}
+.count{text-align:right;font-size:13px;margin:4px 0 12px}.file{position:relative;flex-wrap:wrap;padding:16px;justify-content:center;border:1px dashed #56748d;border-radius:12px;color:#cadff5}#pic{cursor:pointer;opacity:0;position:absolute;inset:0;width:100%;height:100%}small,.count,p,footer{color:#abc2d7}p{font-size:14px;margin:20px 0}
 #preview{max-width:100%;max-height:210px;border-radius:12px;margin:12px auto;display:block}
 #remove{margin:auto;padding:6px 12px;font-size:14px}
 .send{width:100%;min-height:48px;color:#10200c;background:#b9fa34;border:0;font-weight:750}button:disabled{opacity:.55;cursor:default}
 #status:not(:empty){margin:15px 0;color:#ccfa7c;overflow-wrap:anywhere}#status.error{color:#ffb5ad}footer{margin-top:22px;text-align:center;font-size:14px}
 @media(max-width:500px){.tabs button{font-size:14px;flex-direction:column;padding:10px 6px;gap:4px}header{gap:7px}.file{gap:5px}}
 [hidden]{display:none!important}
+
+#email{display:block;width:100%;margin:8px 0 16px;border:1px solid #3c5976;border-radius:12px;background:#081627;color:inherit;font:inherit;padding:12px 15px}
+#history{border-top:1px solid #36506b;margin-top:24px;padding-top:12px}h2{font-size:18px}
+#links div{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:8px}
+#links a{color:#8edcff}#answers{white-space:pre-wrap;overflow-wrap:anywhere}
